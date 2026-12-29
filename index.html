@@ -10,9 +10,11 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="stylesheet" href="./hub/inter.css" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'" />
     <title>Ячейка Офлайн</title>
-    <script type="module" crossorigin src="./assets/index-BAPzNSc4.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-9_C1cIr3.css">
+    <script type="module" crossorigin src="./assets/index-C4F1RO5w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B7izD3au.css">
   <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="root"><section style="max-width:34rem;margin:14vh auto;padding:24px;font:17px system-ui;color:#17233c;">
@@ -20,17 +22,6 @@
   <p id="startup-status" role="status">Загружаю приложение…</p>
   <noscript>Для запуска нужен JavaScript. Записи в хранилище не изменены.</noscript>
   </section></div>
-  <script>
-  (function () {
-    function show() {
-      var el = document.getElementById('startup-status');
-      if (el) el.textContent = 'Приложение не загрузилось. Проверьте подключение и откройте страницу снова. Данные не удалены.';
-    }
-    window.setTimeout(show, 8000);
-    window.addEventListener('error', function (e) {
-      if (e.target && e.target.tagName === 'SCRIPT') show();
-    }, true);
-  })();
-  </script>
+  <script src="./startup.js" defer></script>
   </body>
 </html>
