@@ -1,0 +1,1 @@
+self.addEventListener('message',e=>{if(e.data?.type==='RELEASE_NOTES')e.ports[0]?.postMessage({"version":"0.9.11","changes":["В чек-листах и инвентаризации фон под часами и индикатором заряда на iPhone плавно переходит в градиент шапки."]})});
