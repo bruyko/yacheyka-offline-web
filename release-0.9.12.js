@@ -1,0 +1,1 @@
+self.addEventListener('message',e=>{if(e.data?.type==='RELEASE_NOTES')e.ports[0]?.postMessage({"version":"0.9.12","changes":["Градиентная шапка и скруглённая область под ней теперь на всех мобильных экранах, включая главную, карточки и настройки."]})});
